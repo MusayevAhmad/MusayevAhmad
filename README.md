@@ -1,3 +1,3 @@
 ### 👨‍💻 Ahmad Musayev
 
-Aspiring AI/ML Engineer
+Trying to build stuff 🤷‍♂️
